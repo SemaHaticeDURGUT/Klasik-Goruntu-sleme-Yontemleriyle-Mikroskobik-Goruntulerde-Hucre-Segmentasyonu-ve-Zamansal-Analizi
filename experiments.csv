@@ -1,0 +1,13 @@
+exp_id,intensity,filter,segmentation,morphology,params_json,dev_mae,dev_rmse,note
+E01,none,none,otsu,none,"{""min_area"": 25}",11.8,14.0499,Baseline
+E02,gamma,none,otsu,none,"{""gamma"": 0.75, ""min_area"": 30}",5.9,6.473,Gamma 0.75
+E03,clahe,none,otsu,none,"{""clip_limit"": 2.0, ""tile_grid"": [8, 8], ""min_area"": 30}",6.2,7.8358,CLAHE
+E04,contrast_stretch,none,otsu,none,"{""p_low"": 2.0, ""p_high"": 98.0, ""min_area"": 30}",3.2,3.821,Contrast stretch
+E05,gamma,gaussian,otsu,none,"{""gamma"": 0.75, ""ksize"": 3, ""min_area"": 30}",5.7,6.8484,Gaussian 3x3
+E06,gamma,gaussian,otsu,none,"{""gamma"": 0.75, ""ksize"": 5, ""min_area"": 30}",5.9,7.3689,Gaussian 5x5
+E07,gamma,median,otsu,none,"{""gamma"": 0.75, ""ksize"": 5, ""min_area"": 30}",5.0,6.3875,Median 5x5
+E08,gamma,sharpen,otsu,none,"{""gamma"": 0.75, ""min_area"": 30}",7.9,9.1269,Keskinleştirme
+E09,gamma,gaussian,fixed,none,"{""gamma"": 0.75, ""ksize"": 5, ""thresh"": 110, ""min_area"": 30}",11.6,12.1078,Sabit eşik 110
+E10,gamma,gaussian,adaptive_gaussian,none,"{""gamma"": 0.75, ""ksize"": 5, ""block_size"": 31, ""C"": 2, ""min_area"": 30}",21.9,23.2487,Adaptif Gaussian
+E11,gamma,gaussian,otsu,open,"{""gamma"": 0.75, ""ksize"": 5, ""morph_ksize"": 3, ""min_area"": 30}",5.4,6.8702,Opening 3x3
+E12,gamma,gaussian,otsu,close+open,"{""gamma"": 0.75, ""ksize"": 5, ""morph_ksize"": 3, ""min_area"": 35}",6.0,8.025,Close+Open+Area35

@@ -1,0 +1,16 @@
+order_in_split,block_id,sequence,frame_index,filename,baseline_pred,final_pred
+1,test_block_1,02,29,t029.tif,40,36
+2,test_block_1,02,30,t030.tif,23,40
+3,test_block_1,02,31,t031.tif,17,34
+4,test_block_1,02,32,t032.tif,41,36
+5,test_block_1,02,33,t033.tif,37,39
+6,test_block_2,02,63,t063.tif,42,43
+7,test_block_2,02,64,t064.tif,35,52
+8,test_block_2,02,65,t065.tif,43,46
+9,test_block_2,02,66,t066.tif,39,39
+10,test_block_2,02,67,t067.tif,44,46
+11,test_block_3,02,77,t077.tif,42,46
+12,test_block_3,02,78,t078.tif,42,34
+13,test_block_3,02,79,t079.tif,33,41
+14,test_block_3,02,80,t080.tif,41,39
+15,test_block_3,02,81,t081.tif,31,32

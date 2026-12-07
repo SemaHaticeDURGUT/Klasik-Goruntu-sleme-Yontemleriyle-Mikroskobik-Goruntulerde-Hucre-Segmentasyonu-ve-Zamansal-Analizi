@@ -1,0 +1,4 @@
+pipeline,validation_mae,validation_rmse,avg_time_sec,selected
+Pipeline_A_Stretch_Median5_Otsu_Open,3.0,3.6606,0.059377,True
+Pipeline_B_Gamma_Gauss5_Otsu_Open,7.6,8.7178,0.023632,False
+Pipeline_C_Gamma_Gauss5_Otsu_CloseOpen_WS,11.8,12.1244,0.058041,False

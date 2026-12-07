@@ -1,0 +1,36 @@
+{
+  "seed": 14067,
+  "pipeline_name": "Pipeline_A_Stretch_Median5_Otsu_Open",
+  "steps": {
+    "intensity": {
+      "method": "contrast_stretch",
+      "p_low": 2.0,
+      "p_high": 98.0
+    },
+    "filter": {
+      "method": "median",
+      "ksize": 5
+    },
+    "segmentation": {
+      "method": "otsu"
+    },
+    "morphology": {
+      "method": "open",
+      "morph_ksize": 3,
+      "iterations": 1
+    },
+    "connected_components": {
+      "connectivity": 8,
+      "min_area": 30
+    }
+  },
+  "baseline": {
+    "method": "otsu_ccl",
+    "min_area": 25
+  },
+  "validation_metrics": {
+    "mae": 3.0,
+    "rmse": 3.6606,
+    "avg_time_sec": 0.059377
+  }
+}
